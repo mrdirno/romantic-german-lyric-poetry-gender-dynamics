@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-german-lyric-poetry-gender-dynamics",
+  "title": "The Palimpsest of Cobbles",
+  "tagline": "In a city of stone and scholarship, a poet's search for an authentic voice is disrupted by a woman who carries a map to a different darkness.",
+  "target_words": 64198,
+  "actual_words": 64198,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Search for Authentic Voice",
+    "Gender and Intellectual Space",
+    "The Weight of Inheritance and History",
+    "Landscape as Internal State"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Bruise Upon the Snow",
+      "words": 5349
+    },
+    {
+      "ch": 2,
+      "title": "Smoke and Sonority",
+      "words": 5349
+    },
+    {
+      "ch": 3,
+      "title": "An Invitation in Unforgiving Script",
+      "words": 5349
+    },
+    {
+      "ch": 4,
+      "title": "The Thirst of Roots",
+      "words": 5349
+    },
+    {
+      "ch": 5,
+      "title": "A Fossil in the Pocket",
+      "words": 5349
+    },
+    {
+      "ch": 6,
+      "title": "Granular Silence",
+      "words": 5349
+    },
+    {
+      "ch": 7,
+      "title": "A Map Shed in Darkness",
+      "words": 5349
+    },
+    {
+      "ch": 8,
+      "title": "The Groan in the Earth",
+      "words": 5349
+    },
+    {
+      "ch": 9,
+      "title": "A Constellation of Dust",
+      "words": 5349
+    },
+    {
+      "ch": 10,
+      "title": "The Palimpsest of Cobbles",
+      "words": 5349
+    },
+    {
+      "ch": 11,
+      "title": "A Congregation of Grievances",
+      "words": 5349
+    },
+    {
+      "ch": 12,
+      "title": "The Bloom Upon the Earth",
+      "words": 5349
+    }
+  ]
+}
